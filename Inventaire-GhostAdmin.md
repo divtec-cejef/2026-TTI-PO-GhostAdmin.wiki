@@ -5,7 +5,6 @@
 
 
 POSTES DE JEU
-
 [ ] 4x  PC fixes (1 par joueur) AIF-101299, AIF-101300, AIF-101301, AIF-101302
 
 [ ] 1x  PC serveur AIF-100926
@@ -20,7 +19,6 @@ POSTES DE JEU
 
  
 RÉSEAU
-
 [ ] 1x  Switch Ethernet (8 ports minimum)
 
 [ ] 5x  Câbles Ethernet RJ45 (tous au stock)
@@ -29,14 +27,12 @@ RÉSEAU
  
  
 ALIMENTATION
-
 [ ] 2x  Multiprises (6 à 8 prises chacune)
 
 [ ] 2x  Rallonges électriques (3m minimum)
 
  
 PLAN B (secours)
-
 [ ] 1x  Smartphone avec partage de connexion (hotspot)
 
 plage ip :
