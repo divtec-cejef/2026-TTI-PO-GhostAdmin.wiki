@@ -1,6 +1,8 @@
 # Portes ouvertes
 
+
 ## Inventaire
+
 
 POSTES DE JEU
 
@@ -15,6 +17,7 @@ POSTES DE JEU
 [ ] 5x  Souris (prise dans le stock)
 
 [ ] 4x  Écrans ()
+
  
 RÉSEAU
 
@@ -30,6 +33,7 @@ ALIMENTATION
 [ ] 2x  Multiprises (6 à 8 prises chacune)
 
 [ ] 2x  Rallonges électriques (3m minimum)
+
  
 PLAN B (secours)
 
