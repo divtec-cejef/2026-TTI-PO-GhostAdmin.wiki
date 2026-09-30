@@ -3,7 +3,9 @@
 ## Inventaire
 
 POSTES DE JEU
+
 ─────────────────────────────────────
+
 [ ] 4x  PC fixes (1 par joueur) AIF-101299, AIF-101300, AIF-101301, AIF-101302
 [ ] 1x  PC serveur AIF-100926
 [ ] 1x  TV / vidéoprojecteur (optionnel)
