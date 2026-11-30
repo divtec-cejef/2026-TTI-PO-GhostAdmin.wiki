@@ -7,7 +7,7 @@ Projet réalisé au CEJEF, Division technique, en 2026. Développeurs : Meïssan
 **Ce que fait le code**, en une phrase par bloc :
 
 - **Réseau et salon :** un PC hôte crée la partie et la regarde en spectateur ; 4 PC joueurs la rejoignent par adresse IP, choisissent une couleur et cliquent sur PRÊT.
-- **Partie :** le serveur tire le pirate et les quêtes, déroule les phases (briefing, partie, vote, résultat) et décide de la victoire.
+- **Partie :** le serveur désigne le pirate et les quêtes, déroule les phases (briefing, partie, vote, résultat) et décide de la victoire.
 - **Carte :** bureaux à quêtes, bouton rouge de réunion, routeur, évents du pirate, champ de vision.
 - **Mini-jeux :** 4 missions (corbeille, robot, câbles, mot de passe), chacune avec sa version sabotage.
 - **Interface :** presque tous les écrans sont construits en code (salon, briefing, HUD, vote, minimap, flèches, guide, écran de l'hôte).
