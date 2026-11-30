@@ -12,12 +12,11 @@ POSTES DE JEU
 
 [ ] 1x  écran projecteur
 
-[ ] 5x  Claviers (empruntés dans un carton)
+[ ] 5x  Claviers (prise dans le stock)
 
 [ ] 5x  Souris (prise dans le stock)
 
 [ ] 4x  Écrans (pris dans l'atelier de la classe B1-02)
- 
  
 ALIMENTATION
 [ ] 2x  Multiprises (6 à 8 prises chacune)
